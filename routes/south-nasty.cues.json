@@ -1,0 +1,165 @@
+{
+ "name": "South Nasty",
+ "cues": [
+  {
+   "mi": 0,
+   "type": "start",
+   "title": "Start at Cannon Trailhead",
+   "note": "Head up Cannon Trail to the Wildwood/Germantown lot, then climb Germantown Rd. Watch for cars on the blind turns."
+  },
+  {
+   "mi": 0.73,
+   "type": "BL",
+   "title": "Left onto the unnamed trail",
+   "note": "Inside of the curve, just before the flashing red light at the top of Germantown. Iffy trail; alternative is Germantown to Skyline, then Waterline."
+  },
+  {
+   "mi": 1.1,
+   "type": "L",
+   "title": "Left at the green water tower",
+   "note": "Cross the meadow and head down Waterline Trail."
+  },
+  {
+   "mi": 1.79,
+   "type": "L",
+   "title": "Left on Leif Erikson",
+   "note": "Short jog. Tolinda is just ahead."
+  },
+  {
+   "mi": 1.82,
+   "type": "R",
+   "title": "Right onto Tolinda",
+   "note": "Behind the dirt mound. Descend to Germantown Rd."
+  },
+  {
+   "mi": 2.55,
+   "type": "R",
+   "title": "Right down Germantown Rd",
+   "note": "Cross Germantown, then Bridge Ave, and take the sidewalk. Traffic!"
+  },
+  {
+   "mi": 3.0,
+   "type": "R",
+   "title": "Cross back, right up Springville Rd",
+   "note": "Long paved climb. Continue past the gate and the orange gate."
+  },
+  {
+   "mi": 4.43,
+   "type": "SL",
+   "title": "Sharp left downhill onto Firelane 7",
+   "note": "Just past the orange gate."
+  },
+  {
+   "mi": 4.55,
+   "type": "pass",
+   "title": "Pass Hardesty on your right",
+   "note": "Keep descending Firelane 7."
+  },
+  {
+   "mi": 4.61,
+   "type": "pass",
+   "title": "Pass Trillium on your left"
+  },
+  {
+   "mi": 4.78,
+   "type": "L",
+   "title": "Left onto Ridge Trail",
+   "note": "Descend all the way to the stairs at Bridge Ave."
+  },
+  {
+   "mi": 5.98,
+   "type": "R",
+   "title": "Down the stairs, right on Bridge Ave shoulder",
+   "note": "Shoulder trail 0.37 mi through the parking turnout. Can run like a creek in the rainy season."
+  },
+  {
+   "mi": 6.48,
+   "type": "SR",
+   "title": "Sharp right up Firelane 7A",
+   "note": "Follow the fence until the trail turns up right into the trees. Do not keep following the fence. Steep and muddy."
+  },
+  {
+   "mi": 7.1,
+   "type": "R",
+   "title": "Right on Leif Erikson",
+   "note": "Unmarked spot at the top of 7A. Next turn in 0.14 mi."
+  },
+  {
+   "mi": 7.23,
+   "type": "L",
+   "title": "Left at the \"To Firelane 7\" sign",
+   "note": "The old trail at 0.05 mi is closed."
+  },
+  {
+   "mi": 7.79,
+   "type": "BR",
+   "title": "Stay right at the merge",
+   "note": "Keep climbing."
+  },
+  {
+   "mi": 8.08,
+   "type": "pass",
+   "title": "Pass Ridge Trail",
+   "note": "Keep climbing."
+  },
+  {
+   "mi": 8.25,
+   "type": "SL",
+   "title": "Sharp left at Trillium",
+   "note": "Head down toward Wildwood."
+  },
+  {
+   "mi": 8.47,
+   "type": "L",
+   "title": "Left on Wildwood"
+  },
+  {
+   "mi": 9.31,
+   "type": "L",
+   "title": "Left up Oil Line"
+  },
+  {
+   "mi": 9.66,
+   "type": "BR",
+   "title": "Stay right at the merge"
+  },
+  {
+   "mi": 9.94,
+   "type": "pass",
+   "title": "Pass Ridge Trail"
+  },
+  {
+   "mi": 10.12,
+   "type": "pass",
+   "title": "Pass Trillium"
+  },
+  {
+   "mi": 10.18,
+   "type": "BR",
+   "title": "Bear right toward Hardesty"
+  },
+  {
+   "mi": 10.45,
+   "type": "R",
+   "title": "Jog right on Wildwood, then left down Hardesty"
+  },
+  {
+   "mi": 10.76,
+   "type": "L",
+   "title": "Left on Leif Erikson",
+   "note": "About 2 mi of easy downhill cooldown."
+  },
+  {
+   "mi": 11.87,
+   "type": "pass",
+   "title": "Pass the Wildwood and Tolinda junctions",
+   "note": "Stay on Leif Erikson."
+  },
+  {
+   "mi": 12.82,
+   "type": "finish",
+   "title": "Finish at Cannon Trailhead",
+   "note": "Loop closed. Nice work."
+  }
+ ]
+}

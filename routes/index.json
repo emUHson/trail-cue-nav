@@ -1,0 +1,14 @@
+{
+  "routes": [
+    {
+      "id": "south-nasty",
+      "name": "South Nasty",
+      "area": "Forest Park, Portland · 12.8 mi · ~2,930 ft",
+      "file": "south-nasty.gpx",
+      "cues": "south-nasty.cues.json",
+      "climb_ft": 2930,
+      "credit": "runs4cache South Nasty (GPX by Pete Carleson)",
+      "credit_url": "https://sites.google.com/site/runs4cache/areas/forest-park/south-nasty"
+    }
+  ]
+}
